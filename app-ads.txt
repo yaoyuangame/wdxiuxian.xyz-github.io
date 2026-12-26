@@ -1504,6 +1504,7 @@ smaato.com, 1100058938, RESELLER, 07bcf65f187117b4
 
 #Vungle---------------
 vungle.com,67eca5e9c4ce70001125a2fb,DIRECT,c107d686becd2d77
+liftoff.ai, 67eca5e9c4ce70001125a2fb, DIRECT, c107d686becd2d77
 33across.com,001Pg0000197KcKIAU,RESELLER,bbea06d9c4d2853c
 Contextweb.com,562852,RESELLER,89ff185a4c4e857c
 Media.net,8CU12AQ1Y,RESELLER
