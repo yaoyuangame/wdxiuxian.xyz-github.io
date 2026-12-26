@@ -4,7 +4,7 @@
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>WeiXiao Game Studio — Cultivate Stillness</title>
-<meta name="description" content="WeiXiao Game Studio crafts contemplative games for mobile — quiet systems, long horizons, nothing that wastes your hours.">
+<meta name="description" content="WeiXiao Game Studio builds considered apps for mobile. Maker of DramaPip — vertical short dramas in compact, heart-fluttering episodes.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Noto+Serif+SC:wght@400;500;600;700&family=Inter:wght@200;300;400;500&display=swap" rel="stylesheet">
@@ -172,6 +172,14 @@
     font-family:'Noto Serif SC',serif;font-size:2.1rem;color:var(--jade-2);line-height:1;
     text-shadow:0 0 20px rgba(95,191,168,.6);
   }
+  .flag .art .glyph.app{
+    width:auto;height:auto;border:0;background:transparent;box-shadow:none;
+  }
+  .flag .art .glyph.app img{
+    width:176px;height:176px;border-radius:24%;display:block;
+    box-shadow:0 0 70px rgba(150,90,255,.32), 0 20px 44px rgba(0,0,0,.55);
+  }
+  .appmeta{display:flex;flex-wrap:wrap;gap:6px 18px;margin-top:22px;font-size:.72rem;color:var(--muted)}
 
   /* principles */
   .plist{border-top:1px solid var(--line)}
@@ -317,31 +325,43 @@
   <div class="wrap">
     <div class="shead">
       <span class="zh">二 · 作品</span>
-      <h2>The flagship, and what it refuses to do.</h2>
+      <h2>Our releases, and what they refuse to do.</h2>
     </div>
     <div class="flag">
       <div class="txt">
         <span class="zh">旗 舰</span>
-        <h2>WeiXiao — a puzzle with no clock.</h2>
+        <h2>DramaPip — vertical short dramas.</h2>
         <p>
-          Our flagship release is a hand-authored deduction puzzle. There is no timer, no fail
-          state, and no resource that drains while you think about the next move.
+          Fast-paced vertical episodes that tell a complete story in a compact format — dramatic
+          twists, heartfelt emotions, and characters you actually remember. Made for the commute,
+          the lunch break, or any three spare minutes.
         </p>
         <p>
-          Each board introduces a single idea, then asks you to combine it with everything the
-          game has already taught. Hints are free and unlimited, progress is written on every
-          move, and the whole game runs offline.
+          Swipe up or down to move between episodes, and the player remembers exactly where you
+          stopped. Favorites, an episode list with watched, unwatched and locked markers, and HD
+          quality with immersive audio.
         </p>
+        <div class="appmeta">
+          <span>Free</span>
+          <span>Episodes play with ads</span>
+          <span>Some episodes unlock with membership</span>
+          <span>Updated Dec 21, 2026</span>
+        </div>
         <div class="tags">
-          <span class="tag">Puzzle</span>
-          <span class="tag">Offline</span>
-          <span class="tag">No Fail State</span>
+          <span class="tag">Romance</span>
+          <span class="tag">Short Drama</span>
+          <span class="tag">Vertical Video</span>
           <span class="tag">Free to Start</span>
+        </div>
+        <div class="btns" style="margin-top:28px">
+          <a class="btn btn-primary"
+             href="https://play.google.com/store/apps/details?id=com.shorts.gp.drama.pip"
+             target="_blank" rel="noopener">View on Google Play</a>
         </div>
       </div>
       <div class="art">
         <div class="ring"></div><div class="ring"></div><div class="ring"></div>
-        <div class="glyph"><span>仙</span></div>
+        <div class="glyph app"><img src="assets/dramapip-icon.png" alt="DramaPip app icon"></div>
       </div>
     </div>
   </div>
